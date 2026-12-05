@@ -1,0 +1,21 @@
+{
+  "name": "مدار — قالب شركة ووكالة",
+  "nameEn": "Madar — Corporate & Agency Template",
+  "price": 750,
+  "currency": "EGP",
+  "priceUsd": 19,
+  "pages": [
+    "index.html",
+    "services.html",
+    "work.html",
+    "about.html",
+    "contact.html"
+  ],
+  "tech": "HTML + CSS + JavaScript (بدون أي مكتبة)",
+  "color": "#c2410c",
+  "version": "1.0",
+  "updated": "2026-12-05",
+  "demo": "",
+  "buy": "whatsapp",
+  "license": "single-site"
+}
