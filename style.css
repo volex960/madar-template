@@ -179,3 +179,8 @@ form .row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
 /* ad slots — invisible until a publisher id and slot id exist in ads.config.js */
 .ad-slot{margin:1.6rem 0}
 .ad-slot:empty{display:none;margin:0}
+/* fit the hero to laptop screens and tighten inner-page headers */
+.hero-media img{aspect-ratio:4/5;max-height:min(560px,68vh)}
+.section{padding:clamp(40px,5vw,82px) 0}
+main > .section:first-child{padding-top:clamp(26px,3vw,44px)}
+@media(max-width:960px){.hero-media img{max-height:none}}
